@@ -1,11 +1,11 @@
 # AgentX - 智能对话 Agent 构建平台
 <p align="center">
-  <img src="https://img.shields.io/github/license/conversition/AgentX_ccc_test" alt="License"/>
-  <img src="https://img.shields.io/github/languages/top/conversition/AgentX_ccc_test" alt="Top Language"/>
-  <img src="https://img.shields.io/github/languages/count/conversition/AgentX_ccc_test" alt="Languages"/>
-  <img src="https://img.shields.io/github/repo-size/conversition/AgentX_ccc_test" alt="Repo Size"/>
-  <img src="https://img.shields.io/github/last-commit/conversition/AgentX_ccc_test" alt="Last Commit"/>
-  <img src="https://img.shields.io/github/stars/conversition/AgentX_ccc_test" alt="Stars"/>
+  <img src="https://img.shields.io/github/license/conversition/AgentX" alt="License"/>
+  <img src="https://img.shields.io/github/languages/top/conversition/AgentX" alt="Top Language"/>
+  <img src="https://img.shields.io/github/languages/count/conversition/AgentX" alt="Languages"/>
+  <img src="https://img.shields.io/github/repo-size/conversition/AgentX" alt="Repo Size"/>
+  <img src="https://img.shields.io/github/last-commit/conversition/AgentX" alt="Last Commit"/>
+  <img src="https://img.shields.io/github/stars/conversition/AgentX" alt="Stars"/>
 </p>
 
 基于大模型 (LLM) 与 MCP 协议的智能 Agent 构建平台。无需复杂的流程编排或拖拽设计,通过自然语言对话与工具集成即可创建、发布和管理个性化智能 Agent。
