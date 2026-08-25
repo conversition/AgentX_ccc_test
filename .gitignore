@@ -160,3 +160,31 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# ===== 本项目补充规则 =====
+
+# Claude Code 本地配置（settings.json 含个人权限与路径，不入库）
+.claude/settings.json
+
+# Java 构建产物（后端）
+AgentX/target/
+
+# 运行时数据与临时文件
+*.hprof
+*.pid
+/data/
+/tmp/
+/run/
+
+# 本机部署产物
+*.tar
+*.tar.gz
+*.zip
+production/*.log
+
+# IDE 工作区文件（已跟踪的历史文件不受影响）
+*.code-workspace
+.vscode-server/
+
+# 本地测试生成的文件
+agentx-frontend-plus/test-*.log
