@@ -12,6 +12,8 @@
 
 > 本项目参考开源项目 [lucky-aeon/AgentX](https://github.com/lucky-aeon/AgentX) 进行学习改造,在此基础上补充了架构文档与测试说明。
 
+> 📂 **二开证据文档(供验证)**:[REFACTOR-NOTES.md](docs/REFACTOR-NOTES.md) — 原项目提供什么 / 我改了什么 / 为什么改 · [EVIDENCE.md](docs/EVIDENCE.md) — 核心模块源码路径索引(753 个 Java 类可逐文件核对)
+
 ## ✨ 核心功能
 
 - Agent 管理(创建/发布/编辑)
